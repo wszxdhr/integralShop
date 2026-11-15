@@ -1,5 +1,7 @@
 # integralshop
 
+bash grab.sh  # fetch runtime deps
+
 > A Vue.js project
 
 ## Build Setup
